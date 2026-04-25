@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|c:\\users\\justin\\source\\repos\\atienzalending\\atienzalending\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|solutionrelative:atienzalending\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|c:\\users\\justin\\source\\repos\\atienzalending\\atienzalending\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|solutionrelative:atienzalending\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|c:\\users\\justin\\source\\repos\\atienzalending\\atienzalending\\addloanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|solutionrelative:atienzalending\\addloanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|c:\\users\\justin\\source\\repos\\atienzalending\\atienzalending\\addcustomerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|solutionrelative:atienzalending\\addcustomerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|c:\\users\\justin\\source\\repos\\atienzalending\\atienzalending\\addcustomerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|solutionrelative:atienzalending\\addcustomerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_B0B7K4AB_SQLEXPRESS/atienzaLending/True/SqlTable/dbo.Customers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|c:\\users\\justin\\source\\repos\\atienzalending\\atienzalending\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|solutionrelative:atienzalending\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|c:\\users\\justin\\source\\repos\\atienzalending\\atienzalending\\addloanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|solutionrelative:atienzalending\\addloanform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|c:\\users\\justin\\source\\repos\\atienzalending\\atienzalending\\addpaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|solutionrelative:atienzalending\\addpaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|c:\\users\\justin\\source\\repos\\atienzalending\\atienzalending\\addpaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|solutionrelative:atienzalending\\addpaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Justin\\AppData\\Local\\Temp\\icyvrqoi..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|c:\\users\\justin\\source\\repos\\atienzalending\\atienzalending\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1737171D-70C6-4AFD-9F1D-04AA11EE46C7}|atienzaLending\\atienzaLending.csproj|solutionrelative:atienzalending\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Justin\\AppData\\Local\\Temp\\icyvrqoi..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Justin\\AppData\\Local\\Temp\\icyvrqoi..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1429472103:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddLoanForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddLoanForm.cs",
+              "RelativeDocumentMoniker": "atienzaLending\\AddLoanForm.cs",
+              "ToolTip": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddLoanForm.cs [Design]",
+              "RelativeToolTip": "atienzaLending\\AddLoanForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T14:51:38.547Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\Form1.cs",
+              "RelativeDocumentMoniker": "atienzaLending\\Form1.cs",
+              "ToolTip": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\Form1.cs [Design]",
+              "RelativeToolTip": "atienzaLending\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:58:58.062Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\Form1.cs",
+              "RelativeDocumentMoniker": "atienzaLending\\Form1.cs",
+              "ToolTip": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\Form1.cs",
+              "RelativeToolTip": "atienzaLending\\Form1.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAkwGEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T14:30:32.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddCustomerForm.cs",
+              "DocumentMoniker": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddCustomerForm.cs",
+              "RelativeDocumentMoniker": "atienzaLending\\AddCustomerForm.cs",
+              "ToolTip": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddCustomerForm.cs",
+              "RelativeToolTip": "atienzaLending\\AddCustomerForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T15:07:34.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddCustomerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddCustomerForm.cs",
+              "RelativeDocumentMoniker": "atienzaLending\\AddCustomerForm.cs",
+              "ToolTip": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddCustomerForm.cs [Design]",
+              "RelativeToolTip": "atienzaLending\\AddCustomerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T14:47:28.813Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "dbo.Customers [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_B0B7K4AB_SQLEXPRESS/atienzaLending/True/SqlTable/dbo.Customers.sql",
+              "ToolTip": "dbo.Customers [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-24T15:16:55.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "atienzaLending\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\DatabaseHelper.cs",
+              "RelativeToolTip": "atienzaLending\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T15:06:18.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddLoanForm.cs",
+              "DocumentMoniker": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddLoanForm.cs",
+              "RelativeDocumentMoniker": "atienzaLending\\AddLoanForm.cs",
+              "ToolTip": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddLoanForm.cs",
+              "RelativeToolTip": "atienzaLending\\AddLoanForm.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAtwDcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T14:56:04.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddPaymentForm.cs",
+              "DocumentMoniker": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddPaymentForm.cs",
+              "RelativeDocumentMoniker": "atienzaLending\\AddPaymentForm.cs",
+              "ToolTip": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddPaymentForm.cs",
+              "RelativeToolTip": "atienzaLending\\AddPaymentForm.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T15:09:58.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddPaymentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddPaymentForm.cs",
+              "RelativeDocumentMoniker": "atienzaLending\\AddPaymentForm.cs",
+              "ToolTip": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\AddPaymentForm.cs [Design]",
+              "RelativeToolTip": "atienzaLending\\AddPaymentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T14:59:43.597Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "atienzaLending\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Justin\\source\\repos\\atienzaLending\\atienzaLending\\Form1.Designer.cs",
+              "RelativeToolTip": "atienzaLending\\Form1.Designer.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAYwFQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T14:42:32.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\Justin\\AppData\\Local\\Temp\\icyvrqoi..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\icyvrqoi..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-24T14:18:27.962Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
